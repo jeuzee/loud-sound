@@ -1,0 +1,1 @@
+﻿enum CoverType {defaultCover, likesPlaylistCover, userAddedCover}

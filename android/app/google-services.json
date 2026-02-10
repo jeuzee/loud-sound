@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "556827938684",
+    "project_id": "loud-sound-maperm",
+    "storage_bucket": "loud-sound-maperm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:556827938684:android:1b9852768eebca3326def9",
+        "android_client_info": {
+          "package_name": "ee.maperm.loudsound.loud_sound"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "556827938684-9j498ctt7tic3dgb8drvggj0er7husm2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "ee.maperm.loudsound.loud_sound",
+            "certificate_hash": "f2cad459897e7431a64e8f4b468a4a4ede79726b"
+          }
+        },
+        {
+          "client_id": "556827938684-lpbt3138faf7povohc0ap1pljtqiks6n.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "ee.maperm.loudsound.loud_sound",
+            "certificate_hash": "42301b9088759eb67a7ac80f7c4e153e31e78a55"
+          }
+        },
+        {
+          "client_id": "556827938684-r4ga5k68fgivjs3aj19p02o3klhtu1di.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJ5nACITW-BU-rSiSnu9oca-xt8Kx_Z5Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "556827938684-r4ga5k68fgivjs3aj19p02o3klhtu1di.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

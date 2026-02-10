@@ -1,0 +1,1 @@
+﻿typedef CoverId = String;
